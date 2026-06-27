@@ -13,6 +13,7 @@ add_executable(${TOPIC_NAME}
     ${TOPIC_SOURCES}
     # ${MAIN_SOURCE}
 )
+target_compile_definitions(${TOPIC_NAME} PUBLIC TOPIC_NAME="${TOPIC_NAME}")
 target_include_directories(${TOPIC_NAME} PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include ${CMAKE_CURRENT_SOURCE_DIR}/../include)
 message("Building project: ${TOPIC_NAME} in ${CMAKE_CURRENT_SOURCE_DIR}")
 
