@@ -1,0 +1,2 @@
+# TODO
+- [ ] the command `cmake --build ./build --target run_tests` from the root of the repo just runs tests in subdirectories, but it doesn't build them.  They need to be manually built and that kind of sucks, so fix that
